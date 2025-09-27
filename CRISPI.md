@@ -40,6 +40,7 @@ log out/in (or reboot) to apply group change
 Optional (if pip fails), install the system package:
 sudo apt-get update
 sudo apt-get install -y python3-jetson-gpio
+
 ------
 Kill any stray senders:
 
