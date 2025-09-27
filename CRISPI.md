@@ -40,4 +40,8 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
 Optional (if pip fails), install the system package:
 sudo apt-get update
 sudo apt-get install -y python3-jetson-gpio
+------
+Kill any stray senders:
 
+pgrep -fa zmq_mask_sender.py
+pkill -f zmq_mask_sender.py
