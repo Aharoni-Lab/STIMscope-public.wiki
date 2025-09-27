@@ -35,7 +35,7 @@ pip install Jetson.GPIO
 Ensure your user can access GPIO without sudo:
 sudo usermod -aG gpio $USER
 sudo udevadm control --reload-rules && sudo udevadm trigger
- log out/in (or reboot) to apply group change
+log out/in (or reboot) to apply group change
 
 Optional (if pip fails), install the system package:
 sudo apt-get update
